@@ -8,6 +8,10 @@
 
 [![HR attrition dashboard in Power BI](https://raw.githubusercontent.com/Manali-Aranke/hr-attrition-dashboard/main/powerbi/overview.png)](https://github.com/Manali-Aranke/hr-attrition-dashboard)
 
+## AI agent skills
+
+[Six skills for everyday business analysis](https://github.com/Manali-Aranke/business-analyst-agent-skills): user stories, requirement checks, process reviews, project status, metric checks and agent briefs. A script checks each draft and a person approves it. On 18 made-up test cases they met 114 of 118 marking points. The same AI without them met 103.
+
 ## Data projects
 
 | Project | What it found | Tools |
@@ -24,6 +28,8 @@
 Each one has a process map, user stories with acceptance criteria, and test cases.
 
 - [Store waste dashboard](https://manaliaranke.vercel.app/store-waste/): one store of 8 makes up 22.5% of all waste.
+- [Bulk data changes](https://manaliaranke.vercel.app/bulk-changes/): 25 of 40 sample requests look on time from when an analyst gets them. Counted from when they were raised, it's 12.
+- [Fibre broadband orders](https://manaliaranke.vercel.app/fibre-order/): 10 of 24 sample orders are past their time limit, and 4 of those are stuck at the same step.
 - [Which customers should a retention team call first?](https://manaliaranke.vercel.app/customer-churn/) A call list cut from 1,669 customers to 366.
 - [Audit-readiness kit](https://manaliaranke.vercel.app/audit-kit/): a weekly project status worked out from dates, amounts and counts.
 

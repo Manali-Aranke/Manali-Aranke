@@ -10,7 +10,11 @@
 
 ## AI agent skills
 
-[Six skills for everyday business analysis](https://github.com/Manali-Aranke/business-analyst-agent-skills): user stories, requirement checks, process reviews, project status, metric checks and agent briefs. A script checks each draft and a person approves it. On 18 made-up test cases they met 114 of 118 marking points. The same AI without them met 103.
+**[Six AI skills for everyday business analysis](https://github.com/Manali-Aranke/business-analyst-agent-skills)**
+
+They help with jobs like turning a client call into user stories, or checking whether a project reported as Green really is. AI can sound right and still be wrong, so a script checks every draft and a person approves it.
+
+Tested on 18 made-up cases, they scored 114 out of 118. The same AI scored 103 on its own.
 
 ## Data projects
 
